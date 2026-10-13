@@ -76,3 +76,7 @@ python2 GenQuiz.py
 ## 维护建议
 
 若要恢复开发，建议先把数据文件从 `eval()` 载入方式迁移到 JSON，再将脚本升级到 Python 3，并用 `pathlib`/`subprocess` 替换平台相关的 shell 命令。之后再针对现代 TeX Live 或 MiKTeX 固定可复现的依赖版本。
+
+## 许可证
+
+仓库中的原创脚本采用 MIT 许可证，见 `LICENSE`。`xinhuadicts/` 中的字典数据抓取自第三方网站（hanzizidian.com），古诗原文属于公共领域，二者均不在 MIT 许可范围内；字典数据的使用和再分发请遵守原网站的条款。
